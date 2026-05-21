@@ -1,0 +1,270 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\katle\\OneDrive\\Desktop\\Projects\\4th year\\2026_SOD417C_1_1\\Projects\\Assignment 4\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FE33E353-9599-AD12-5A9F-1182A1F4053B}|Assembly-CSharp.csproj|C:\\Users\\katle\\OneDrive\\Desktop\\Projects\\4th year\\2026_SOD417C_1_1\\Projects\\Assignment 4\\assets\\scripts\\enemy\\enemypatrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE33E353-9599-AD12-5A9F-1182A1F4053B}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\enemy\\enemypatrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE33E353-9599-AD12-5A9F-1182A1F4053B}|Assembly-CSharp.csproj|C:\\Users\\katle\\OneDrive\\Desktop\\Projects\\4th year\\2026_SOD417C_1_1\\Projects\\Assignment 4\\assets\\scripts\\traps\\enemydamage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE33E353-9599-AD12-5A9F-1182A1F4053B}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\traps\\enemydamage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE33E353-9599-AD12-5A9F-1182A1F4053B}|Assembly-CSharp.csproj|c:\\users\\katle\\onedrive\\desktop\\projects\\4th year\\2026_sod417c_1_1\\projects\\assignment 4\\assets\\scripts\\core\\gamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE33E353-9599-AD12-5A9F-1182A1F4053B}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\core\\gamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE33E353-9599-AD12-5A9F-1182A1F4053B}|Assembly-CSharp.csproj|C:\\Users\\katle\\OneDrive\\Desktop\\Projects\\4th year\\2026_SOD417C_1_1\\Projects\\Assignment 4\\assets\\scripts\\health\\health.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE33E353-9599-AD12-5A9F-1182A1F4053B}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\health\\health.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE33E353-9599-AD12-5A9F-1182A1F4053B}|Assembly-CSharp.csproj|C:\\Users\\katle\\OneDrive\\Desktop\\Projects\\4th year\\2026_SOD417C_1_1\\Projects\\Assignment 4\\assets\\scripts\\player\\playercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE33E353-9599-AD12-5A9F-1182A1F4053B}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\player\\playercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE33E353-9599-AD12-5A9F-1182A1F4053B}|Assembly-CSharp.csproj|C:\\Users\\katle\\OneDrive\\Desktop\\Projects\\4th year\\2026_SOD417C_1_1\\Projects\\Assignment 4\\assets\\scripts\\health\\healthbar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE33E353-9599-AD12-5A9F-1182A1F4053B}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\health\\healthbar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE33E353-9599-AD12-5A9F-1182A1F4053B}|Assembly-CSharp.csproj|C:\\Users\\katle\\OneDrive\\Desktop\\Projects\\4th year\\2026_SOD417C_1_1\\Projects\\Assignment 4\\assets\\scripts\\health\\healthcollectible.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE33E353-9599-AD12-5A9F-1182A1F4053B}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\health\\healthcollectible.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE33E353-9599-AD12-5A9F-1182A1F4053B}|Assembly-CSharp.csproj|C:\\Users\\katle\\OneDrive\\Desktop\\Projects\\4th year\\2026_SOD417C_1_1\\Projects\\Assignment 4\\assets\\scripts\\traps\\enemyprojectile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE33E353-9599-AD12-5A9F-1182A1F4053B}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\traps\\enemyprojectile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE33E353-9599-AD12-5A9F-1182A1F4053B}|Assembly-CSharp.csproj|C:\\Users\\katle\\OneDrive\\Desktop\\Projects\\4th year\\2026_SOD417C_1_1\\Projects\\Assignment 4\\assets\\scripts\\traps\\enemy_sideways.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE33E353-9599-AD12-5A9F-1182A1F4053B}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\traps\\enemy_sideways.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE33E353-9599-AD12-5A9F-1182A1F4053B}|Assembly-CSharp.csproj|C:\\Users\\katle\\OneDrive\\Desktop\\Projects\\4th year\\2026_SOD417C_1_1\\Projects\\Assignment 4\\assets\\scripts\\player\\playerattack.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE33E353-9599-AD12-5A9F-1182A1F4053B}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\player\\playerattack.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE33E353-9599-AD12-5A9F-1182A1F4053B}|Assembly-CSharp.csproj|C:\\Users\\katle\\OneDrive\\Desktop\\Projects\\4th year\\2026_SOD417C_1_1\\Projects\\Assignment 4\\assets\\scripts\\icefloor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE33E353-9599-AD12-5A9F-1182A1F4053B}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\icefloor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE33E353-9599-AD12-5A9F-1182A1F4053B}|Assembly-CSharp.csproj|C:\\Users\\katle\\OneDrive\\Desktop\\Projects\\4th year\\2026_SOD417C_1_1\\Projects\\Assignment 4\\assets\\scripts\\coinscript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE33E353-9599-AD12-5A9F-1182A1F4053B}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\coinscript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE33E353-9599-AD12-5A9F-1182A1F4053B}|Assembly-CSharp.csproj|C:\\Users\\katle\\OneDrive\\Desktop\\Projects\\4th year\\2026_SOD417C_1_1\\Projects\\Assignment 4\\assets\\scripts\\blinkingwarninglight.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE33E353-9599-AD12-5A9F-1182A1F4053B}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\blinkingwarninglight.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\katle\\OneDrive\\Desktop\\Projects\\4th year\\2026_SOD417C_1_1\\Projects\\Assignment 4\\Assets\\Scripts\\CameraController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\CameraController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE33E353-9599-AD12-5A9F-1182A1F4053B}|Assembly-CSharp.csproj|C:\\Users\\katle\\OneDrive\\Desktop\\Projects\\4th year\\2026_SOD417C_1_1\\Projects\\Assignment 4\\assets\\scripts\\mudslow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE33E353-9599-AD12-5A9F-1182A1F4053B}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\mudslow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EnemyDamage.cs",
+              "DocumentMoniker": "C:\\Users\\katle\\OneDrive\\Desktop\\Projects\\4th year\\2026_SOD417C_1_1\\Projects\\Assignment 4\\Assets\\Scripts\\Traps\\EnemyDamage.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Traps\\EnemyDamage.cs",
+              "ToolTip": "C:\\Users\\katle\\OneDrive\\Desktop\\Projects\\4th year\\2026_SOD417C_1_1\\Projects\\Assignment 4\\Assets\\Scripts\\Traps\\EnemyDamage.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Traps\\EnemyDamage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T15:44:51.341Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "GameManager.cs",
+              "DocumentMoniker": "C:\\Users\\katle\\OneDrive\\Desktop\\Projects\\4th year\\2026_SOD417C_1_1\\Projects\\Assignment 4\\Assets\\Scripts\\Core\\GameManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Core\\GameManager.cs",
+              "ToolTip": "C:\\Users\\katle\\OneDrive\\Desktop\\Projects\\4th year\\2026_SOD417C_1_1\\Projects\\Assignment 4\\Assets\\Scripts\\Core\\GameManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Core\\GameManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T08:01:13.024Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Healthbar.cs",
+              "DocumentMoniker": "C:\\Users\\katle\\OneDrive\\Desktop\\Projects\\4th year\\2026_SOD417C_1_1\\Projects\\Assignment 4\\Assets\\Scripts\\Health\\Healthbar.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Health\\Healthbar.cs",
+              "ToolTip": "C:\\Users\\katle\\OneDrive\\Desktop\\Projects\\4th year\\2026_SOD417C_1_1\\Projects\\Assignment 4\\Assets\\Scripts\\Health\\Healthbar.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Health\\Healthbar.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T20:35:52.284Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EnemyPatrol.cs",
+              "DocumentMoniker": "C:\\Users\\katle\\OneDrive\\Desktop\\Projects\\4th year\\2026_SOD417C_1_1\\Projects\\Assignment 4\\Assets\\Scripts\\Enemy\\EnemyPatrol.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Enemy\\EnemyPatrol.cs",
+              "ToolTip": "C:\\Users\\katle\\OneDrive\\Desktop\\Projects\\4th year\\2026_SOD417C_1_1\\Projects\\Assignment 4\\Assets\\Scripts\\Enemy\\EnemyPatrol.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Enemy\\EnemyPatrol.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAowDQAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T01:06:11.793Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "HealthCollectible.cs",
+              "DocumentMoniker": "C:\\Users\\katle\\OneDrive\\Desktop\\Projects\\4th year\\2026_SOD417C_1_1\\Projects\\Assignment 4\\Assets\\Scripts\\Health\\HealthCollectible.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Health\\HealthCollectible.cs",
+              "ToolTip": "C:\\Users\\katle\\OneDrive\\Desktop\\Projects\\4th year\\2026_SOD417C_1_1\\Projects\\Assignment 4\\Assets\\Scripts\\Health\\HealthCollectible.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Health\\HealthCollectible.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T20:34:50.84Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Health.cs",
+              "DocumentMoniker": "C:\\Users\\katle\\OneDrive\\Desktop\\Projects\\4th year\\2026_SOD417C_1_1\\Projects\\Assignment 4\\Assets\\Scripts\\Health\\Health.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Health\\Health.cs",
+              "ToolTip": "C:\\Users\\katle\\OneDrive\\Desktop\\Projects\\4th year\\2026_SOD417C_1_1\\Projects\\Assignment 4\\Assets\\Scripts\\Health\\Health.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Health\\Health.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T20:33:05.183Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PlayerController.cs",
+              "DocumentMoniker": "C:\\Users\\katle\\OneDrive\\Desktop\\Projects\\4th year\\2026_SOD417C_1_1\\Projects\\Assignment 4\\Assets\\Scripts\\Player\\PlayerController.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Player\\PlayerController.cs",
+              "ToolTip": "C:\\Users\\katle\\OneDrive\\Desktop\\Projects\\4th year\\2026_SOD417C_1_1\\Projects\\Assignment 4\\Assets\\Scripts\\Player\\PlayerController.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Player\\PlayerController.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAQwEkAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T01:43:13.333Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "EnemyProjectile.cs",
+              "DocumentMoniker": "C:\\Users\\katle\\OneDrive\\Desktop\\Projects\\4th year\\2026_SOD417C_1_1\\Projects\\Assignment 4\\Assets\\Scripts\\Traps\\EnemyProjectile.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Traps\\EnemyProjectile.cs",
+              "ToolTip": "C:\\Users\\katle\\OneDrive\\Desktop\\Projects\\4th year\\2026_SOD417C_1_1\\Projects\\Assignment 4\\Assets\\Scripts\\Traps\\EnemyProjectile.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Traps\\EnemyProjectile.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwCYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T15:42:57.54Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Enemy_Sideways.cs",
+              "DocumentMoniker": "C:\\Users\\katle\\OneDrive\\Desktop\\Projects\\4th year\\2026_SOD417C_1_1\\Projects\\Assignment 4\\Assets\\Scripts\\Traps\\Enemy_Sideways.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Traps\\Enemy_Sideways.cs",
+              "ToolTip": "C:\\Users\\katle\\OneDrive\\Desktop\\Projects\\4th year\\2026_SOD417C_1_1\\Projects\\Assignment 4\\Assets\\Scripts\\Traps\\Enemy_Sideways.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Traps\\Enemy_Sideways.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAowDAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T15:37:23.058Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "PlayerAttack.cs",
+              "DocumentMoniker": "C:\\Users\\katle\\OneDrive\\Desktop\\Projects\\4th year\\2026_SOD417C_1_1\\Projects\\Assignment 4\\Assets\\Scripts\\Player\\PlayerAttack.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Player\\PlayerAttack.cs",
+              "ToolTip": "C:\\Users\\katle\\OneDrive\\Desktop\\Projects\\4th year\\2026_SOD417C_1_1\\Projects\\Assignment 4\\Assets\\Scripts\\Player\\PlayerAttack.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Player\\PlayerAttack.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T15:24:25.737Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CoinScript.cs",
+              "DocumentMoniker": "C:\\Users\\katle\\OneDrive\\Desktop\\Projects\\4th year\\2026_SOD417C_1_1\\Projects\\Assignment 4\\Assets\\Scripts\\CoinScript.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\CoinScript.cs",
+              "ToolTip": "C:\\Users\\katle\\OneDrive\\Desktop\\Projects\\4th year\\2026_SOD417C_1_1\\Projects\\Assignment 4\\Assets\\Scripts\\CoinScript.cs",
+              "RelativeToolTip": "Assets\\Scripts\\CoinScript.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T07:34:15.682Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "BlinkingWarningLight.cs",
+              "DocumentMoniker": "C:\\Users\\katle\\OneDrive\\Desktop\\Projects\\4th year\\2026_SOD417C_1_1\\Projects\\Assignment 4\\Assets\\Scripts\\BlinkingWarningLight.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\BlinkingWarningLight.cs",
+              "ToolTip": "C:\\Users\\katle\\OneDrive\\Desktop\\Projects\\4th year\\2026_SOD417C_1_1\\Projects\\Assignment 4\\Assets\\Scripts\\BlinkingWarningLight.cs",
+              "RelativeToolTip": "Assets\\Scripts\\BlinkingWarningLight.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T19:43:25.692Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IceFloor.cs",
+              "DocumentMoniker": "C:\\Users\\katle\\OneDrive\\Desktop\\Projects\\4th year\\2026_SOD417C_1_1\\Projects\\Assignment 4\\Assets\\Scripts\\IceFloor.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\IceFloor.cs",
+              "ToolTip": "C:\\Users\\katle\\OneDrive\\Desktop\\Projects\\4th year\\2026_SOD417C_1_1\\Projects\\Assignment 4\\Assets\\Scripts\\IceFloor.cs",
+              "RelativeToolTip": "Assets\\Scripts\\IceFloor.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAAFEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T09:52:03.697Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CameraController.cs",
+              "DocumentMoniker": "C:\\Users\\katle\\OneDrive\\Desktop\\Projects\\4th year\\2026_SOD417C_1_1\\Projects\\Assignment 4\\Assets\\Scripts\\CameraController.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\CameraController.cs",
+              "ToolTip": "C:\\Users\\katle\\OneDrive\\Desktop\\Projects\\4th year\\2026_SOD417C_1_1\\Projects\\Assignment 4\\Assets\\Scripts\\CameraController.cs",
+              "RelativeToolTip": "Assets\\Scripts\\CameraController.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T19:45:51.577Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "MudSlow.cs",
+              "DocumentMoniker": "C:\\Users\\katle\\OneDrive\\Desktop\\Projects\\4th year\\2026_SOD417C_1_1\\Projects\\Assignment 4\\Assets\\Scripts\\MudSlow.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\MudSlow.cs",
+              "ToolTip": "C:\\Users\\katle\\OneDrive\\Desktop\\Projects\\4th year\\2026_SOD417C_1_1\\Projects\\Assignment 4\\Assets\\Scripts\\MudSlow.cs",
+              "RelativeToolTip": "Assets\\Scripts\\MudSlow.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T08:50:56.802Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
